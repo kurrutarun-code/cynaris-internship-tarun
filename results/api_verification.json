@@ -1,0 +1,38 @@
+{
+  "port_tested": 50989,
+  "root_status_code": 200,
+  "root_body": {
+    "project": "MLOps Capstone: Full Production Pipeline",
+    "organization": "Cynaris Solutions Private Limited",
+    "version": "1.0.0",
+    "docs_url": "/docs",
+    "health_url": "/health",
+    "predict_url": "/predict"
+  },
+  "health_status_code": 200,
+  "health_body": {
+    "status": "healthy",
+    "model_loaded": true,
+    "model_path": "models/baseline_model.joblib",
+    "model_name": "RandomForestRegressor",
+    "version": "1.0.0",
+    "message": "FastAPI service and baseline model are ready for inference."
+  },
+  "predict_status_code": 200,
+  "predict_body": {
+    "predicted_median_house_value": 4.3076,
+    "estimated_price_usd": 430762.65,
+    "model_name": "RandomForestRegressor",
+    "model_version": "1.0.0",
+    "input_features": {
+      "MedInc": 8.3252,
+      "HouseAge": 41.0,
+      "AveRooms": 6.9841,
+      "AveBedrms": 1.0238,
+      "Population": 322.0,
+      "AveOccup": 2.5556,
+      "Latitude": 37.88,
+      "Longitude": -122.23
+    }
+  }
+}

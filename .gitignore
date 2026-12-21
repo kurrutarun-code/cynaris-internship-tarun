@@ -1,0 +1,56 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local MLflow tracking database and large run directories
+mlruns/
+mlartifacts/
+mlflow.db
+*.db-journal
+
+# DVC local cache (metadata .dvc files remain tracked)
+.dvc/cache/
+.dvc/tmp/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep Week 1 dataset, models summary, docs, screenshots, and key results
+!data/sample_dataset.csv
+!results/week1_results.csv
+!results/model_metrics.json
+!results/dataset_report.json
+!results/figures/
+!docs/*.png

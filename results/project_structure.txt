@@ -1,0 +1,102 @@
+====================================================================
+CYNARIS AI/ML INTERNSHIP — PROJECT STRUCTURE REPORT
+====================================================================
+Generated (UTC) : 2026-12-21T08:51:38.571623+00:00
+Project Root    : C:\Users\kurru\.gemini\antigravity\scratch\ai-ml-internship
+Top Directories : .github, app, configs, data, docs, models, results, scripts, src, tests
+Top-Level Files : .gitignore, Dockerfile, app.py, dashboard.py, docker-compose.yml, requirements.txt, week1_checklist.py
+Python Files    : 26 (excluding venv and __pycache__)
+
+Key MLOps Components:
+  - Main Application Entry Point    : app.py
+  - FastAPI Application Module      : app/main.py
+  - ML Training Entry Point         : src/train.py
+  - Dataset Loading Module          : src/data_loader.py
+  - Preprocessing Module            : src/preprocessing.py
+  - Evaluation Module               : src/evaluate.py
+  - MLflow Configuration            : configs/config.yaml (section: mlflow)
+  - Environment & Project Settings  : configs/config.yaml
+  - Dashboard Entry Point           : dashboard.py
+
+Project Directory Tree:
+ai-ml-internship/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── model_service.py
+│   └── schemas.py
+├── configs/
+│   └── config.yaml
+├── data/
+│   └── README.md
+├── docs/
+│   ├── architecture.md
+│   ├── data_flow.md
+│   └── README.md
+├── models/
+│   └── README.md
+├── results/
+│   ├── figures/
+│   ├── environment_report.json
+│   └── README.md
+├── scripts/
+│   ├── eda.py
+│   ├── environment_check.py
+│   ├── generate_evidence.py
+│   ├── load_data.py
+│   ├── numpy_fundamentals.py
+│   ├── pandas_fundamentals.py
+│   ├── project_structure.py
+│   ├── python_fundamentals.py
+│   └── week1_checklist.py
+├── src/
+│   ├── __init__.py
+│   ├── data_loader.py
+│   ├── evaluate.py
+│   ├── model_utils.py
+│   ├── preprocessing.py
+│   └── train.py
+├── tests/
+│   ├── test_api.py
+│   ├── test_data_loader.py
+│   ├── test_model.py
+│   └── test_training.py
+├── .gitignore
+├── app.py
+├── dashboard.py
+├── docker-compose.yml
+├── Dockerfile
+├── requirements.txt
+└── week1_checklist.py
+
+Python Source Files:
+  - app/__init__.py
+  - app/main.py
+  - app/model_service.py
+  - app/schemas.py
+  - app.py
+  - dashboard.py
+  - scripts/eda.py
+  - scripts/environment_check.py
+  - scripts/generate_evidence.py
+  - scripts/load_data.py
+  - scripts/numpy_fundamentals.py
+  - scripts/pandas_fundamentals.py
+  - scripts/project_structure.py
+  - scripts/python_fundamentals.py
+  - scripts/week1_checklist.py
+  - src/__init__.py
+  - src/data_loader.py
+  - src/evaluate.py
+  - src/model_utils.py
+  - src/preprocessing.py
+  - src/train.py
+  - tests/test_api.py
+  - tests/test_data_loader.py
+  - tests/test_model.py
+  - tests/test_training.py
+  - week1_checklist.py
+====================================================================

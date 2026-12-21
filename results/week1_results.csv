@@ -1,0 +1,2 @@
+timestamp,experiment_name,run_id,model_name,train_rows,test_rows,n_estimators,max_depth,random_state,mse,rmse,mae,r2_score
+2026-12-21T08:53:44.705986+00:00,MLOps-Baseline-Experiment,0ae18ccc67d04d209176c83ee68691ea,RandomForestRegressor,16512,4128,100,12,42,0.271488,0.521045,0.343795,0.792822

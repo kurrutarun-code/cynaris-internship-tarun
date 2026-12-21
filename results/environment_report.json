@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-21T08:51:34.448394+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.10",
+  "python_executable": "C:\\Users\\kurru\\.gemini\\antigravity\\scratch\\ai-ml-internship\\venv\\Scripts\\python.exe",
+  "virtual_environment": {
+    "active": true,
+    "sys_prefix": "C:\\Users\\kurru\\.gemini\\antigravity\\scratch\\ai-ml-internship\\venv",
+    "sys_base_prefix": "C:\\Users\\kurru\\AppData\\Local\\Programs\\Python\\Python312",
+    "virtual_env_var": ""
+  },
+  "git": {
+    "available": true,
+    "version": "git version 2.53.0.windows.1"
+  },
+  "docker": {
+    "available": true,
+    "version": "Docker version 29.10.1, build c48360f"
+  },
+  "packages_summary": {
+    "total_checked": 17,
+    "installed": 17,
+    "missing": []
+  },
+  "packages": [
+    {
+      "name": "mlflow",
+      "installed": true,
+      "version": "3.19.0"
+    },
+    {
+      "name": "fastapi",
+      "installed": true,
+      "version": "0.168.3"
+    },
+    {
+      "name": "uvicorn",
+      "installed": true,
+      "version": "0.58.0"
+    },
+    {
+      "name": "scikit-learn",
+      "installed": true,
+      "version": "1.10.0"
+    },
+    {
+      "name": "docker",
+      "installed": true,
+      "version": "7.2.0"
+    },
+    {
+      "name": "numpy",
+      "installed": true,
+      "version": "2.5.5"
+    },
+    {
+      "name": "pandas",
+      "installed": true,
+      "version": "2.3.3"
+    },
+    {
+      "name": "matplotlib",
+      "installed": true,
+      "version": "3.11.2"
+    },
+    {
+      "name": "seaborn",
+      "installed": true,
+      "version": "0.13.2"
+    },
+    {
+      "name": "joblib",
+      "installed": true,
+      "version": "1.6.0"
+    },
+    {
+      "name": "pytest",
+      "installed": true,
+      "version": "9.2.0"
+    },
+    {
+      "name": "httpx",
+      "installed": true,
+      "version": "0.29.0"
+    },
+    {
+      "name": "evidently",
+      "installed": true,
+      "version": "0.7.23"
+    },
+    {
+      "name": "dvc",
+      "installed": true,
+      "version": "3.67.1"
+    },
+    {
+      "name": "streamlit",
+      "installed": true,
+      "version": "1.68.0"
+    },
+    {
+      "name": "pyyaml",
+      "installed": true,
+      "version": "6.0.5"
+    },
+    {
+      "name": "plotly",
+      "installed": true,
+      "version": "5.24.1"
+    }
+  ]
+}
