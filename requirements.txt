@@ -25,3 +25,8 @@ plotly>=5.20.0
 
 # Testing
 pytest>=8.0.0
+
+# Notebooks (Week 2 EDA, Feature Engineering & Scaling)
+nbformat>=5.9.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0

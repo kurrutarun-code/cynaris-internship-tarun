@@ -1,0 +1,52 @@
+{
+  "scaler_type": "StandardScaler",
+  "scaler_path": "models/scaler.pkl",
+  "target_column": "MedHouseVal",
+  "base_feature_columns": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "engineered_feature_columns": [
+    "BedroomsPerRoom",
+    "RoomsPerPerson",
+    "EstimatedHouseholds",
+    "LogPopulation",
+    "LogAveOccup"
+  ],
+  "feature_columns": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "BedroomsPerRoom",
+    "RoomsPerPerson",
+    "EstimatedHouseholds",
+    "LogPopulation",
+    "LogAveOccup"
+  ],
+  "imputation_values": {
+    "MedInc": 3.5458,
+    "HouseAge": 29.0,
+    "AveRooms": 5.235873651414888,
+    "AveBedrms": 1.0492855684833642,
+    "Population": 1167.0,
+    "AveOccup": 2.8172397135276888,
+    "Latitude": 34.26,
+    "Longitude": -118.51,
+    "BedroomsPerRoom": 0.2028076518377135,
+    "RoomsPerPerson": 1.9415405132113077,
+    "EstimatedHouseholds": 410.0,
+    "LogPopulation": 7.0630481633881725,
+    "LogAveOccup": 1.3395275733315186
+  }
+}

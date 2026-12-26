@@ -241,8 +241,33 @@ All evidence images are stored in `docs/` and generated directly from real execu
 
 ---
 
-## 12. Limitations & Conclusion
+## 12. Week 2 — EDA, Cleaning, Feature Engineering, Scaling & Preprocessing Pipeline
 
-- DVC pipelines, MLflow Model Registry promotion, Docker image builds, and Evidently drift reports are scaffolded/planned for Weeks 4–9 and are not claimed as fully productionized in Week 1.
-- No GitHub remote URL was preconfigured; push commands are provided after local commit.
-- Week 1 successfully delivers a working, tested, reproducible MLOps baseline ready for mentor review at Cynaris Solutions Private Limited.
+All five Week 2 deliverables (`W2D1`–`W2D5`) have been added without modifying or breaking any Week 1 functionality.
+
+| Day | Key Files | Verified Highlights |
+| --- | --- | --- |
+| **W2D1** | `notebooks/week2_day1_eda.ipynb`, `docs/week2/eda_report.md`, `docs/week2/eda_distributions.png`, `docs/week2/correlation_heatmap.png` | `20,640 × 9`, `0` missing (`[]` >5%), `0` duplicates. Top 3 correlations: `MedInc` (`+0.6881`), `AveRooms` (`+0.1519`), `Latitude` (`-0.1442`). |
+| **W2D2** | `scripts/clean_dataset.py`, `data/cleaned_dataset.csv`, `docs/week2/missing_data_report.md` | Zero missing values before & after; `assert df.isnull().sum().sum() == 0` passed; `>40%` drop threshold documented. |
+| **W2D3** | `src/feature_engineering.py`, `notebooks/feature_engineering.ipynb`, `data/engineered_dataset.csv`, `docs/week2/feature_engineering_report.md` | Added 5 leak-free features (`BedroomsPerRoom`, `RoomsPerPerson`, `EstimatedHouseholds`, `LogPopulation`, `LogAveOccup`); `20,640 × 14`. |
+| **W2D4** | `notebooks/scaling.ipynb`, `models/scaler.pkl`, `models/preprocessing_config.json`, `docs/week2/scaling_report.md`, `docs/week2/scaling_comparison.png` | Compared `StandardScaler`, `MinMaxScaler`, `RobustScaler` on train split only; chose `StandardScaler`. Notes Random Forest is generally insensitive to monotonic scaling. |
+| **W2D5** | `preprocessing/__init__.py`, `preprocessing/pipeline.py`, `tests/test_preprocessing_pipeline.py` | Callable `preprocess(df, fit=False)` returns leak-free scaled `(X, y)`. Verified shapes: `X_train (16512, 13)`, `X_test (4128, 13)`, `0` missing. |
+
+### Run Week 2 Commands (Windows PowerShell)
+```powershell
+python scripts/clean_dataset.py
+python preprocessing/pipeline.py
+python -m pytest tests/ -v        # 22 passed (15 Week 1 + 7 Week 2)
+python week1_checklist.py         # 25/25 passed
+python scripts/week2_checklist.py # 19/19 passed
+```
+
+Full summary: [`docs/week2_report.md`](docs/week2_report.md).
+
+---
+
+## 13. Limitations & Conclusion
+
+- DVC pipelines, MLflow Model Registry promotion, Docker image builds, and Evidently drift reports are scaffolded/planned for Weeks 4–9 and are not claimed as fully productionized yet.
+- Week 2 changes are left uncommitted locally for review before pushing to `https://github.com/kurrutarun-code/cynaris-internship-tarun`.
+- Weeks 1 and 2 together deliver a tested, reproducible MLOps foundation and leak-free preprocessing pipeline ready for mentor review at Cynaris Solutions Private Limited.

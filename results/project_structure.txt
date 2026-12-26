@@ -1,11 +1,11 @@
 ====================================================================
 CYNARIS AI/ML INTERNSHIP — PROJECT STRUCTURE REPORT
 ====================================================================
-Generated (UTC) : 2026-12-21T08:51:38.571623+00:00
+Generated (UTC) : 2026-12-26T06:22:48.521451+00:00
 Project Root    : C:\Users\kurru\.gemini\antigravity\scratch\ai-ml-internship
-Top Directories : .github, app, configs, data, docs, models, results, scripts, src, tests
-Top-Level Files : .gitignore, Dockerfile, app.py, dashboard.py, docker-compose.yml, requirements.txt, week1_checklist.py
-Python Files    : 26 (excluding venv and __pycache__)
+Top Directories : .github, app, configs, data, docs, models, notebooks, preprocessing, results, scripts, src, tests
+Top-Level Files : .gitignore, Dockerfile, README.md, app.py, dashboard.py, docker-compose.yml, mlflow.db, requirements.txt, week1_checklist.py
+Python Files    : 33 (excluding venv and __pycache__)
 
 Key MLOps Components:
   - Main Application Entry Point    : app.py
@@ -31,18 +31,63 @@ ai-ml-internship/
 ├── configs/
 │   └── config.yaml
 ├── data/
-│   └── README.md
+│   ├── cleaned_dataset.csv
+│   ├── engineered_dataset.csv
+│   ├── README.md
+│   └── sample_dataset.csv
 ├── docs/
+│   ├── week2/
+│   │   ├── correlation_heatmap.png
+│   │   ├── eda_distributions.png
+│   │   ├── eda_report.md
+│   │   ├── eda_target_distribution.png
+│   │   ├── feature_engineering_correlations.png
+│   │   ├── feature_engineering_distributions.png
+│   │   ├── feature_engineering_report.md
+│   │   ├── missing_data_report.md
+│   │   ├── scaling_comparison.png
+│   │   └── scaling_report.md
+│   ├── api_verification.png
 │   ├── architecture.md
 │   ├── data_flow.md
-│   └── README.md
+│   ├── dataset_loaded.png
+│   ├── eda_report.md
+│   ├── environment_verification.png
+│   ├── model_evaluation.png
+│   ├── README.md
+│   ├── training_report.md
+│   ├── week1_output.png
+│   ├── week1_report.md
+│   └── week2_report.md
 ├── models/
-│   └── README.md
+│   ├── baseline_model.joblib
+│   ├── preprocessing_config.json
+│   ├── README.md
+│   └── scaler.pkl
+├── notebooks/
+│   ├── feature_engineering.ipynb
+│   ├── scaling.ipynb
+│   └── week2_day1_eda.ipynb
+├── preprocessing/
+│   ├── __init__.py
+│   └── pipeline.py
 ├── results/
 │   ├── figures/
+│   │   ├── correlation_heatmap.png
+│   │   ├── feature_distributions.png
+│   │   ├── income_vs_value.png
+│   │   └── target_distribution.png
+│   ├── api_verification.json
+│   ├── dataset_report.json
 │   ├── environment_report.json
-│   └── README.md
+│   ├── model_metrics.json
+│   ├── pandas_exercise_output.csv
+│   ├── project_structure.txt
+│   ├── README.md
+│   └── week1_results.csv
 ├── scripts/
+│   ├── build_week2_notebooks.py
+│   ├── clean_dataset.py
 │   ├── eda.py
 │   ├── environment_check.py
 │   ├── generate_evidence.py
@@ -51,11 +96,13 @@ ai-ml-internship/
 │   ├── pandas_fundamentals.py
 │   ├── project_structure.py
 │   ├── python_fundamentals.py
-│   └── week1_checklist.py
+│   ├── week1_checklist.py
+│   └── week2_checklist.py
 ├── src/
 │   ├── __init__.py
 │   ├── data_loader.py
 │   ├── evaluate.py
+│   ├── feature_engineering.py
 │   ├── model_utils.py
 │   ├── preprocessing.py
 │   └── train.py
@@ -63,12 +110,15 @@ ai-ml-internship/
 │   ├── test_api.py
 │   ├── test_data_loader.py
 │   ├── test_model.py
+│   ├── test_preprocessing_pipeline.py
 │   └── test_training.py
 ├── .gitignore
 ├── app.py
 ├── dashboard.py
 ├── docker-compose.yml
 ├── Dockerfile
+├── mlflow.db
+├── README.md
 ├── requirements.txt
 └── week1_checklist.py
 
@@ -79,6 +129,10 @@ Python Source Files:
   - app/schemas.py
   - app.py
   - dashboard.py
+  - preprocessing/__init__.py
+  - preprocessing/pipeline.py
+  - scripts/build_week2_notebooks.py
+  - scripts/clean_dataset.py
   - scripts/eda.py
   - scripts/environment_check.py
   - scripts/generate_evidence.py
@@ -88,15 +142,18 @@ Python Source Files:
   - scripts/project_structure.py
   - scripts/python_fundamentals.py
   - scripts/week1_checklist.py
+  - scripts/week2_checklist.py
   - src/__init__.py
   - src/data_loader.py
   - src/evaluate.py
+  - src/feature_engineering.py
   - src/model_utils.py
   - src/preprocessing.py
   - src/train.py
   - tests/test_api.py
   - tests/test_data_loader.py
   - tests/test_model.py
+  - tests/test_preprocessing_pipeline.py
   - tests/test_training.py
   - week1_checklist.py
 ====================================================================
